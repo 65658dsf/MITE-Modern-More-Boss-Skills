@@ -1,0 +1,10 @@
+<?xml version="1.0" ?>
+<launchConfiguration type="org.eclipse.jdt.launching.localJavaApplication">
+    <stringAttribute key="org.eclipse.jdt.launching.PROJECT_ATTR" value="mite-modern-more-boss-skills-MITE Modern More Boss Skills"></stringAttribute>
+    <stringAttribute key="org.eclipse.jdt.launching.MAIN_TYPE" value="net.neoforged.devlaunch.Main"></stringAttribute>
+    <stringAttribute key="org.eclipse.jdt.launching.PROGRAM_ARGUMENTS" value=" &quot;@D:\\Coding\\LemonDev\\minecraft\\MITE Modern More Boss Skills\\build\\moddev\\gameTestServerRunProgramArgs.txt&quot;"></stringAttribute>
+    <stringAttribute key="org.eclipse.jdt.launching.VM_ARGUMENTS" value=" &quot;@D:\\Coding\\LemonDev\\minecraft\\MITE Modern More Boss Skills\\build\\moddev\\gameTestServerRunVmArgs.txt&quot; &quot;-Dfml.modFolders=more_boss_skills%%D:\\Coding\\LemonDev\\minecraft\\MITE Modern More Boss Skills\\bin\\main;more_boss_skills%%D:\\Coding\\LemonDev\\minecraft\\MITE Modern More Boss Skills\\bin\\gametest&quot;"></stringAttribute>
+    <stringAttribute key="org.eclipse.jdt.launching.WORKING_DIRECTORY" value="D:\Coding\LemonDev\minecraft\MITE Modern More Boss Skills\build\verification\gametest-run"></stringAttribute>
+    <booleanAttribute key="org.eclipse.jdt.launching.STOP_IN_MAIN" value="false"></booleanAttribute>
+    <booleanAttribute key="org.eclipse.jdt.launching.ATTR_ATTR_USE_ARGFILE" value="false"></booleanAttribute>
+</launchConfiguration>
